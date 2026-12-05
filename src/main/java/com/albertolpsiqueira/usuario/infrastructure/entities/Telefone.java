@@ -1,0 +1,23 @@
+package com.albertolpsiqueira.usuario.infrastructure.entities;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+@Entity
+@NoArgsConstructor
+@AllArgsConstructor
+@Getter
+@Setter
+@EqualsAndHashCode(of = "id")
+@ToString
+public class Telefone {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    @Column(name = "telefone", length = 10)
+    private String numero;
+    @Column(name = "ddd", length = 3)
+    private String ddd;
+
+}
