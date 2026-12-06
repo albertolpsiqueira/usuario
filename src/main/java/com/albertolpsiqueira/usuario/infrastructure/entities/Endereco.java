@@ -11,6 +11,7 @@ import lombok.*;
 @Setter
 @EqualsAndHashCode(of = "id")
 @ToString
+@Builder
 public class Endereco {
 
     @Id
